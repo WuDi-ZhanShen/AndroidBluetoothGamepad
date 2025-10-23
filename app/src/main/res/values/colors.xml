@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="a">#009688</color>
+    <color name="colorAccent">#6672b3</color>
+    <color name="bgWhite">#e4e2e6</color>
+    <color name="bgBlack">#303034</color>
+    <color name="wrong">#FF3D00</color>
+
+</resources>
